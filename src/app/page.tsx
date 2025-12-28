@@ -93,10 +93,7 @@ export default function Home() {
           <h1 className="text-3xl md:text-5xl font-bold tracking-tighter mb-4">
             AWS Connectivity Tester
           </h1>
-          <p className="text-zinc-500 dark:text-zinc-400 text-lg max-w-2xl">
-            Verify your application's connection to key AWS services.
-            Ensure your environment variables are configured correctly before testing.
-          </p>
+
         </header>
 
         <div className="grid grid-cols-1 md:grid-cols-2 gap-6">
@@ -123,10 +120,7 @@ export default function Home() {
         </div>
 
         <footer className="mt-20 pt-8 border-t border-zinc-200 dark:border-zinc-800 text-center text-sm text-zinc-500">
-          <p>
-            Make sure to rename <code className="bg-zinc-200 dark:bg-zinc-800 px-1 py-0.5 rounded">env-example.txt</code> to
-            <code className="bg-zinc-200 dark:bg-zinc-800 px-1 py-0.5 rounded ml-1">.env.local</code> and add your credentials.
-          </p>
+
         </footer>
       </div>
     </main>
